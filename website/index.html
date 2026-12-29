@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DigCrate: a Mac DJ set planner for harmonic mixing</title>
-  <meta name="description" content="DigCrate is a Mac app that reads the BPM, key, and energy of your local library and helps you build DJ sets that mix in key, then exports them to Rekordbox XML or M3U. Free download; Pro is a one-time purchase." />
+  <meta name="description" content="Describe a DJ set in plain English and DigCrate builds it from the music on your Mac, in keys and tempos that mix. Exports to Rekordbox XML or M3U. Free download; Pro is a one-time purchase." />
   <link rel="canonical" href="https://digcrate.backspinlabs.com/" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1b1b1d" media="(prefers-color-scheme: dark)" />
   <meta property="og:title" content="DigCrate: a Mac DJ set planner for harmonic mixing" />
-  <meta property="og:description" content="DigCrate is a Mac app that reads the BPM, key, and energy of your local library and helps you build DJ sets that mix in key, then exports them to Rekordbox XML or M3U. Free download; Pro is a one-time purchase." />
+  <meta property="og:description" content="Describe a DJ set in plain English and DigCrate builds it from the music on your Mac, in keys and tempos that mix. Exports to Rekordbox XML or M3U. Free download; Pro is a one-time purchase." />
   <meta property="og:url" content="https://digcrate.backspinlabs.com/" />
   <meta property="og:site_name" content="DigCrate" />
   <meta property="og:type" content="website" />
@@ -19,14 +19,14 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="DigCrate: a Mac DJ set planner for harmonic mixing" />
-  <meta name="twitter:description" content="DigCrate is a Mac app that reads the BPM, key, and energy of your local library and helps you build DJ sets that mix in key, then exports them to Rekordbox XML or M3U. Free download; Pro is a one-time purchase." />
+  <meta name="twitter:description" content="Describe a DJ set in plain English and DigCrate builds it from the music on your Mac, in keys and tempos that mix. Exports to Rekordbox XML or M3U. Free download; Pro is a one-time purchase." />
   <meta name="twitter:image" content="https://digcrate.backspinlabs.com/og-image.png" />
   <link rel="icon" href="/app-icon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/app-icon.png" />
   <link rel="preload" href="/fonts/big-shoulders-display-800-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/backspin.css" />
-  <link rel="stylesheet" href="/digcrate.css" />
+  <link rel="stylesheet" href="/home.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -55,117 +55,240 @@
   </script>
   <script defer src="/ga-clicks.js"></script>
 </head>
-<body class="digcrate">
+<body class="digcrate home">
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="head"><div class="head-in">
-  <a class="brand" href="/"><img src="/app-icon.png" alt="" width="512" height="512" />DigCrate</a>
-  <nav aria-label="Primary">
-    <a href="#features">What it does</a>
-    <a href="#pricing">Free and Pro</a>
-    <a href="#requirements">What your Mac needs</a>
-    <a href="https://backspinlabs.com">Backspin Labs</a>
-  </nav>
+<header class="top"><div class="wrap">
+<a class="logo" href="/" aria-label="DigCrate home"><img src="/app-icon.png" alt="" width="40" height="40"><span class="word">DigCrate</span></a>
+<nav aria-label="Main">
+  <a class="hide" href="#features">What it does</a>
+  <a class="hide" href="#pricing">Price</a>
+  <a class="hide" href="/harmonic-mixing-mac">Mixing guide</a>
+  <a class="btn" data-ga="app_store_click" href="https://apps.apple.com/us/app/digcrate/id6779803539">Download</a>
+</nav>
 </div></header>
 
-<div class="frame">
-
-  <aside class="sheet" aria-labelledby="sheet-title">
-    <h2 id="sheet-title">Before you download</h2>
-    <h3>What you need</h3>
-    <p>A Mac with Apple Silicon and macOS 14 Sonoma or later. Planning with Apple’s on-device model needs macOS 26 and Apple Intelligence.</p>
-    <h3>Price</h3>
-    <p>Free to download. DigCrate Pro is $19.99 once in the US, with no subscription.</p>
-    <h3>Privacy</h3>
-    <p>Audio analysis runs on your Mac. No DigCrate account is required.</p>
-    <a class="btn" href="https://apps.apple.com/us/app/digcrate/id6779803539" data-ga="app_store_click">Download on the Mac App Store</a>
-  </aside>
-
-  <main id="main">
-    <h1>Plan DJ sets that mix in key.</h1>
-    <p class="lede">DigCrate is a Mac app that reads your local library for BPM, musical key, and energy, then helps you build sets with clean harmonic transitions and export playlists for Rekordbox and other DJ software.</p>
-
-    <section class="band" id="features" aria-label="What it does">
-      <div>
-        <h2>Analyze your library on your Mac</h2>
-        <p>Point DigCrate at a folder and it reads the BPM, the musical key in <a href="/camelot-wheel">8A-style harmonic notation</a>, and the energy of every track. On macOS 27 it also uses Apple’s music analysis to find each track’s sections and phrases.</p>
-        <p>If your files already have keys and BPM in their tags, from Mixed In Key or anything else, DigCrate uses those.</p>
-        <p>Tracks with shaky analysis are flagged in a review queue. Fix a BPM or key by hand, confirm the rest, and keep your library clean.</p>
-        <p>Audition any track from a smart cue point near the part that matters, not the silence at the top. Filter by BPM, key, or energy, search by text, and see counts, ranges, and most-common keys for the whole library.</p>
-        <figure class="shot shot-wide">
-          <img src="/images/library-window.jpg" width="990" height="704" alt="DigCrate’s Library screen, listing 36 analyzed tracks with BPM, key, energy, and confidence columns, plus filters and a review queue" />
-          <figcaption>The Library screen, from the published Mac app.</figcaption>
-        </figure>
-      </div>
-      <div id="workflow">
-        <h2>Describe the set, then review the plan</h2>
-        <p>Describe the set in plain English, such as “60-minute liquid roller, mellow start, peak around minute 40,” and the planner picks and orders tracks from your library for flow.</p>
-        <p>Every handoff is scored on the harmonic wheel, with a short note on why it works or clashes. Listen through the transitions, then reorder tracks or fill a gap before you export.</p>
-        <figure class="shot shot-wide">
-          <img src="/images/build-set-window.jpg" width="990" height="599" alt="DigCrate’s Build Set screen, with a set name, a 60-minute duration, and a prompt reading “60 minute party set. pop remixes and fun”" loading="lazy" />
-          <figcaption>The Build Set screen.</figcaption>
-        </figure>
-      </div>
-      <div>
-        <h2>Find the weak transitions and fill them</h2>
-        <p>Weak transitions are flagged with the BPM, key, and energy of a bridge track that would smooth them over. One click opens Beatport, Spotify, or SoundCloud searches for that profile in your browser.</p>
-      </div>
-      <div>
-        <h2>Export to Rekordbox XML or M3U</h2>
-        <p>Export a finished set as Rekordbox XML or an M3U playlist with its track metadata, so Rekordbox or other DJ software that reads M3U can import it. <a href="/rekordbox-playlists-by-key">How to import a set into Rekordbox</a>.</p>
-      </div>
-    </section>
-
-    <section class="section" id="pricing" aria-labelledby="pricing-title">
-      <h2 id="pricing-title">Free and Pro</h2>
-      <div class="cols">
-        <div>
-          <h3>Free</h3>
-          <p>Scan, analyze, and preview your whole library, with the review queue, search, and stats.</p>
-        </div>
-        <div>
-          <h3>DigCrate Pro</h3>
-          <p>$19.99 once on the US App Store. No subscription.</p>
-          <p>Set planning, transition scoring, gap analysis, bridge-track discovery, and Rekordbox XML and M3U export.</p>
-        </div>
-      </div>
-      <p class="small">Local App Store pricing may vary.</p>
-    </section>
-
-    <section class="section" id="requirements" aria-labelledby="requirements-title">
-      <h2 id="requirements-title">What your Mac needs</h2>
-      <p>DigCrate runs on Apple Silicon with macOS 14 or later. Apple’s on-device language-model planning requires macOS 26 or later with Apple Intelligence enabled and available. A model server you configure is another option; without an available language model, the planner can fall back to rules-based ordering.</p>
-      <p>A configured model server receives your planning prompt and selected track metadata, so use a server you trust. DigCrate does not include Apple Cloud planning. <a href="/privacy">Read the privacy details</a>.</p>
-    </section>
-
-    <section class="section" id="cli" aria-labelledby="cli-title">
-      <h2 id="cli-title">Open-source CLI</h2>
-      <p>The <a href="https://github.com/backspinlabs/digcrate" data-ga="github_click">DigCrate CLI</a> on GitHub is a separate Python tool that scans, plans, and exports from the terminal. Its planner uses an OpenAI API key you supply.</p>
-    </section>
-
-    <section class="section" id="updates" aria-labelledby="signup-title">
-      <h2 id="signup-title">Email updates</h2>
-      <div class="signup">
-        <form id="dc-signup">
-          <label for="dc-signup-email">Email address</label>
-          <input type="email" id="dc-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" maxlength="254" required />
-          <button class="btn" type="submit">Sign up</button>
-        </form>
-        <p id="dc-signup-msg" class="msg" role="status" aria-live="polite"></p>
-        <p class="small">Occasional emails about new Backspin Labs tools. By subscribing you agree to receive them. See our <a href="/privacy">privacy policy</a>.</p>
-      </div>
-    </section>
-
-    <footer class="foot">
-      <p>© 2026 Backspin Labs, LLC. Allen, Texas.</p>
-      <p><a href="https://apps.apple.com/us/app/digcrate/id6779803539" data-ga="app_store_click">Mac App Store</a> · <a href="https://github.com/backspinlabs/digcrate" data-ga="github_click">GitHub</a> · <a href="/privacy">Privacy</a></p>
-      <p class="foot-note">Guides: <a href="/harmonic-mixing-mac">Harmonic mixing on a Mac</a> · <a href="/camelot-wheel">The Camelot wheel explained</a> · <a href="/rekordbox-playlists-by-key">Rekordbox playlists in key order</a></p>
-      <p class="foot-note">DigCrate is made by <a href="https://backspinlabs.com">Backspin Labs</a>. Contact: <a href="mailto:hi@backspinlabs.com" data-ga="contact_click">hi@backspinlabs.com</a></p>
-      <p class="foot-note">Camelot Wheel is a trademark of Mixed In Key LLC. Rekordbox is a trademark of AlphaTheta Corporation; Beatport, Spotify, and SoundCloud are trademarks of their respective owners. DigCrate is not affiliated with or endorsed by any of them.</p>
-    </footer>
-  </main>
-
+<main id="main">
+<section class="gold open"><div class="wrap">
+<div class="say">
+<h1>Describe the set.<br>It digs the crate.</h1>
+<p class="lead">DigCrate is a Mac app that builds DJ sets from your own music, in keys and tempos that mix.</p>
+<div class="act"><a class="btn" data-ga="app_store_click" href="https://apps.apple.com/us/app/digcrate/id6779803539">Get it on the Mac App Store</a></div>
+<p class="small">Free to download. Pro is $19.99 once.</p>
 </div>
+<div class="sleeve">
+<svg class="rec" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="296" fill="#111"/><path fill="#2b2b2b" d="M442.5 42.9A294 294 0 0 1 515.0 99.5L386.3 219.5A118 118 0 0 0 357.2 196.8zM157.5 557.1A294 294 0 0 1 85.0 500.5L213.7 380.5A118 118 0 0 0 242.8 403.2z"/><g fill="none" stroke="#3f3f3f" stroke-width="1.6"><circle cx="300" cy="300" r="276"/><circle cx="300" cy="300" r="262"/><circle cx="300" cy="300" r="251"/><circle cx="300" cy="300" r="236"/><circle cx="300" cy="300" r="222"/><circle cx="300" cy="300" r="211"/><circle cx="300" cy="300" r="198"/><circle cx="300" cy="300" r="184"/><circle cx="300" cy="300" r="170"/><circle cx="300" cy="300" r="159"/><circle cx="300" cy="300" r="146"/><circle cx="300" cy="300" r="134"/></g><circle cx="300" cy="300" r="112" fill="#fff"/><path fill="#111" d="M228 256h26a44 44 0 0 1 0 88h-26zm19 16v56h7a28 28 0 0 0 0-56z"/><path fill="#111" d="M372 252a48 48 0 0 0 0 96z"/><path fill="none" stroke="#fff" stroke-width="2.4" d="M372 261a39 39 0 0 0 0 78M372 270a30 30 0 0 0 0 60"/><path fill="#fff" d="M372 286a14 14 0 0 0 0 28z"/><circle cx="300" cy="300" r="6" fill="#111"/></svg>
+<picture><source media="(max-width:699px)" srcset="/images/home-brief.jpg" width="896" height="752"><img class="win" src="/images/home-set.jpg" width="1760" height="1304" alt="A set in DigCrate, built from the prompt: 90 minute afro house into melodic house set for sunset, organic groove opening, steady lift, warm emotional finish."></picture>
+</div>
+</div></section>
+
+<section class="part" id="features"><div class="wrap two mid">
+<div>
+<h2>Write it the way you’d say it.</h2>
+<blockquote>“60 minute liquid dnb journey, start mellow, build to a peak around minute 40, then cool down”</blockquote>
+<p class="lead">It speaks rollers, UKG, neuro, hardgroove, and afro. If your library is short on a style, it tells you.</p>
+</div>
+<ol class="crate" aria-label="A 60-minute set, record by record: it starts mellow at 172 BPM, peaks at minute 36, and cools down.">
+<li><span>0 min</span><div class="slv c1" style="width:48%"><b>5A</b><i>172 BPM</i></div></li>
+<li><span>6 min</span><div class="slv c1" style="width:54%"><b>6A</b><i>172 BPM</i></div></li>
+<li><span>12 min</span><div class="slv c2" style="width:60%"><b>6A</b><i>173 BPM</i></div></li>
+<li><span>18 min</span><div class="slv c3" style="width:67%"><b>7A</b><i>173 BPM</i></div></li>
+<li><span>24 min</span><div class="slv c3" style="width:73%"><b>7B</b><i>174 BPM</i></div></li>
+<li><span>30 min</span><div class="slv c4" style="width:81%"><b>8B</b><i>174 BPM</i></div></li>
+<li><span>36 min</span><div class="slv c5" style="width:92%"><b>8A</b><i>175 BPM</i></div></li>
+<li><span>42 min</span><div class="slv c3" style="width:76%"><b>9A</b><i>174 BPM</i></div></li>
+<li><span>48 min</span><div class="slv c2" style="width:61%"><b>8A</b><i>174 BPM</i></div></li>
+<li><span>54 min</span><div class="slv c1" style="width:47%"><b>7A</b><i>172 BPM</i></div></li>
+</ol>
+</div></section>
+
+<section class="night part" id="workflow"><div class="wrap spin">
+<div>
+<h2>Tap a key to mix it in next.</h2>
+<p class="lead">The bright ones fit. Every blend in your set gets this score, along with tempo, energy, and phrasing.</p>
+<div class="fit" id="fit" role="status"><div class="num"><span id="pct">80</span>%</div><p><b id="pair">7A into 8A</b><br><span id="why">Adjacent harmonic keys</span></p></div>
+<ol class="run" id="run" aria-label="Keys you’ve played"><li>7A</li><li>8A</li></ol>
+</div>
+<div class="deck"><svg viewBox="0 -34 600 634" role="group" aria-label="The 24 keys as a record">
+<path class="needle" d="M282 -32h36l-18 38z"/>
+<g class="disc" id="disc"><circle cx="300" cy="300" r="296" fill="#000"/>
+<g class="k f20" data-k="1B"><path d="M502.2 502.2A286 286 0 0 1 374.0 576.3L351.8 493.2A200 200 0 0 0 441.4 441.4z"/><text x="422" y="522" font-size="34" style="transform-origin:422px 510px">1B</text></g>
+<g class="k f20" data-k="2B"><path d="M374.0 576.3A286 286 0 0 1 226.0 576.3L248.2 493.2A200 200 0 0 0 351.8 493.2z"/><text x="300" y="555" font-size="34" style="transform-origin:300px 543px">2B</text></g>
+<g class="k f20" data-k="3B"><path d="M226.0 576.3A286 286 0 0 1 97.8 502.2L158.6 441.4A200 200 0 0 0 248.2 493.2z"/><text x="178" y="522" font-size="34" style="transform-origin:178px 510px">3B</text></g>
+<g class="k f20" data-k="4B"><path d="M97.8 502.2A286 286 0 0 1 23.7 374.0L106.8 351.8A200 200 0 0 0 158.6 441.4z"/><text x="90" y="433" font-size="34" style="transform-origin:90px 421px">4B</text></g>
+<g class="k f20" data-k="5B"><path d="M23.7 374.0A286 286 0 0 1 23.7 226.0L106.8 248.2A200 200 0 0 0 106.8 351.8z"/><text x="57" y="312" font-size="34" style="transform-origin:57px 300px">5B</text></g>
+<g class="k f20" data-k="6B"><path d="M23.7 226.0A286 286 0 0 1 97.8 97.8L158.6 158.6A200 200 0 0 0 106.8 248.2z"/><text x="90" y="190" font-size="34" style="transform-origin:90px 178px">6B</text></g>
+<g class="k f20" data-k="7B"><path d="M97.8 97.8A286 286 0 0 1 226.0 23.7L248.2 106.8A200 200 0 0 0 158.6 158.6z"/><text x="178" y="101" font-size="34" style="transform-origin:178px 90px">7B</text></g>
+<g class="k f80" data-k="8B"><path d="M226.0 23.7A286 286 0 0 1 374.0 23.7L351.8 106.8A200 200 0 0 0 248.2 106.8z"/><text x="300" y="69" font-size="34" style="transform-origin:300px 57px">8B</text></g>
+<g class="k f20" data-k="9B"><path d="M374.0 23.7A286 286 0 0 1 502.2 97.8L441.4 158.6A200 200 0 0 0 351.8 106.8z"/><text x="422" y="101" font-size="34" style="transform-origin:422px 90px">9B</text></g>
+<g class="k f20" data-k="10B"><path d="M502.2 97.8A286 286 0 0 1 576.3 226.0L493.2 248.2A200 200 0 0 0 441.4 158.6z"/><text x="510" y="190" font-size="34" style="transform-origin:510px 178px">10B</text></g>
+<g class="k f20" data-k="11B"><path d="M576.3 226.0A286 286 0 0 1 576.3 374.0L493.2 351.8A200 200 0 0 0 493.2 248.2z"/><text x="543" y="312" font-size="34" style="transform-origin:543px 300px">11B</text></g>
+<g class="k f20" data-k="12B"><path d="M576.3 374.0A286 286 0 0 1 502.2 502.2L441.4 441.4A200 200 0 0 0 493.2 351.8z"/><text x="510" y="433" font-size="34" style="transform-origin:510px 421px">12B</text></g>
+<g class="k f20" data-k="1A"><path d="M438.6 438.6A196 196 0 0 1 350.7 489.3L330.0 412.0A116 116 0 0 0 382.0 382.0z"/><text x="378" y="446" font-size="29" style="transform-origin:378px 436px">1A</text></g>
+<g class="k f20" data-k="2A"><path d="M350.7 489.3A196 196 0 0 1 249.3 489.3L270.0 412.0A116 116 0 0 0 330.0 412.0z"/><text x="300" y="467" font-size="29" style="transform-origin:300px 457px">2A</text></g>
+<g class="k f20" data-k="3A"><path d="M249.3 489.3A196 196 0 0 1 161.4 438.6L218.0 382.0A116 116 0 0 0 270.0 412.0z"/><text x="222" y="446" font-size="29" style="transform-origin:222px 436px">3A</text></g>
+<g class="k f20" data-k="4A"><path d="M161.4 438.6A196 196 0 0 1 110.7 350.7L188.0 330.0A116 116 0 0 0 218.0 382.0z"/><text x="164" y="389" font-size="29" style="transform-origin:164px 378px">4A</text></g>
+<g class="k f20" data-k="5A"><path d="M110.7 350.7A196 196 0 0 1 110.7 249.3L188.0 270.0A116 116 0 0 0 188.0 330.0z"/><text x="143" y="310" font-size="29" style="transform-origin:143px 300px">5A</text></g>
+<g class="k f50" data-k="6A"><path d="M110.7 249.3A196 196 0 0 1 161.4 161.4L218.0 218.0A116 116 0 0 0 188.0 270.0z"/><text x="164" y="232" font-size="29" style="transform-origin:164px 222px">6A</text></g>
+<g class="k f80" data-k="7A"><path d="M161.4 161.4A196 196 0 0 1 249.3 110.7L270.0 188.0A116 116 0 0 0 218.0 218.0z"/><text x="222" y="174" font-size="29" style="transform-origin:222px 164px">7A</text></g>
+<g class="k f100" data-k="8A"><path d="M249.3 110.7A196 196 0 0 1 350.7 110.7L330.0 188.0A116 116 0 0 0 270.0 188.0z"/><text x="300" y="153" font-size="29" style="transform-origin:300px 143px">8A</text></g>
+<g class="k f80" data-k="9A"><path d="M350.7 110.7A196 196 0 0 1 438.6 161.4L382.0 218.0A116 116 0 0 0 330.0 188.0z"/><text x="378" y="174" font-size="29" style="transform-origin:378px 164px">9A</text></g>
+<g class="k f50" data-k="10A"><path d="M438.6 161.4A196 196 0 0 1 489.3 249.3L412.0 270.0A116 116 0 0 0 382.0 218.0z"/><text x="436" y="232" font-size="29" style="transform-origin:436px 222px">10A</text></g>
+<g class="k f20" data-k="11A"><path d="M489.3 249.3A196 196 0 0 1 489.3 350.7L412.0 330.0A116 116 0 0 0 412.0 270.0z"/><text x="457" y="310" font-size="29" style="transform-origin:457px 300px">11A</text></g>
+<g class="k f20" data-k="12A"><path d="M489.3 350.7A196 196 0 0 1 438.6 438.6L382.0 382.0A116 116 0 0 0 412.0 330.0z"/><text x="436" y="389" font-size="29" style="transform-origin:436px 378px">12A</text></g>
+</g>
+<circle cx="300" cy="300" r="106" fill="#fff"/><text id="now" x="300" y="326" font-size="84">8A</text>
+</svg></div>
+</div></section>
+
+<section class="part"><div class="wrap two flip mid">
+<div class="miss" role="img" aria-label="A 122 BPM record in 8A, a missing record, then a 134 BPM record in 9B. The record to find is 128 BPM in 8B.">
+<div class="lp c1"><b>8A</b><i>122 BPM</i></div>
+<div class="lp gone"><b>8B</b><i>128 BPM</i><em>Find this one</em></div>
+<div class="lp c5"><b>9B</b><i>134 BPM</i></div>
+</div>
+<div>
+<h2>It knows which record you’re missing.</h2>
+<p class="lead">When two tracks clash, DigCrate names the tempo and key that would bridge them. If you own one, it shows you.</p>
+<p>If you don’t, one click searches Beatport, Spotify, or SoundCloud.</p>
+</div>
+</div></section>
+
+<section class="grey part lib"><div class="wrap">
+<h2>Point it at a folder. It reads every track.</h2>
+<p class="lead">BPM, key, and energy, worked out on your Mac. Already tagged in Mixed In Key or Rekordbox? It keeps your tags.</p>
+<div class="view"><picture><source media="(max-width:699px)" srcset="/images/home-library-phone.jpg" width="932" height="667"><img src="/images/home-library.jpg" loading="lazy" width="1682" height="667" alt="DigCrate’s Library: a list of tracks with the BPM, key, and energy of each, and a mark beside the ones to review."></picture></div>
+</div></section>
+
+<section class="gold part siri"><div class="wrap">
+<h2>“Siri, plan a DJ set with DigCrate.”</h2>
+<p class="lead">On macOS 27, Pro builds a set from Siri or Shortcuts, and your sets show up in Spotlight.</p>
+</div></section>
+
+<section class="part"><div class="wrap two">
+<h2>Made for the night before.</h2>
+<dl class="rows">
+<div><dt>Out to Rekordbox</dt><dd>Export XML and the set loads in order, with BPM and key. Other software gets an M3U.</dd></div>
+<div><dt>Previews past the intro</dt><dd>Play starts near the part that matters, not the silence at the top.</dd></div>
+<div><dt>Your ears win</dt><dd>Fix a BPM or key by hand and it stays fixed. Shaky reads wait in a review queue.</dd></div>
+<div><dt>Half-time counts</dt><dd>87 BPM into 174 is a match.</dd></div>
+<div><dt>Music on a drive</dt><dd>Unplug it. DigCrate remembers the folder until it’s back.</dd></div>
+</dl>
+</div></section>
+
+<section class="night part"><div class="wrap two mid">
+<h2>Your music stays on your Mac.</h2>
+<p class="lead">There’s no account and no upload. Sets are planned by Apple’s on-device model, or by one you run yourself in LM Studio, Ollama, or llama.cpp.</p>
+</div></section>
+
+<section class="part" id="pricing"><div class="wrap two flip">
+<div>
+<h2>Buy it once.</h2>
+<div class="num big">$19.99</div>
+<p>No subscription. That’s the US price, and it may vary by country.</p>
+</div>
+<div class="plans">
+<div><h3>Free</h3><p>Scan, analyze, and preview your whole library. Search it, fix it, and see its stats.</p></div>
+<div><h3>Pro</h3><p>Build sets, score every blend, find the missing record, and export.</p></div>
+<a class="btn" data-ga="app_store_click" href="https://apps.apple.com/us/app/digcrate/id6779803539">Get it on the Mac App Store</a>
+</div>
+</div></section>
+
+<section class="grey part" id="requirements"><div class="wrap two">
+<h2>Questions</h2>
+<div>
+<details><summary>Will it run on my Mac?</summary><p>It needs Apple Silicon and macOS 14 or later. Apple’s on-device model needs macOS 26 with Apple Intelligence turned on. On macOS 27, DigCrate also finds each track’s sections and phrases.</p></details>
+<details><summary>What if I don’t have Apple Intelligence?</summary><p>DigCrate still builds the set. It goes by key, tempo, and energy instead of a language model.</p></details>
+<details><summary>Which files does it read?</summary><p>MP3, FLAC, WAV, AIFF, and M4A. It never changes them.</p></details>
+<details><summary>Does anything leave my Mac?</summary><p>Not on its own. A store search opens in your browser. If you set up a model server, it gets your description and track details, never the audio. <a href="/privacy">Privacy policy</a></p></details>
+<details id="cli"><summary>Is there a command-line version?</summary><p>Yes, a separate open-source tool <a data-ga="github_click" href="https://github.com/backspinlabs/digcrate">on GitHub</a>. It’s written in Python and plans with your own OpenAI key.</p></details>
+</div>
+</div></section>
+
+<section class="gold end"><div class="wrap">
+<div><h2>Start with the crate you’ve got.</h2>
+<div class="act"><a class="btn" data-ga="app_store_click" href="https://apps.apple.com/us/app/digcrate/id6779803539">Get it on the Mac App Store</a></div></div>
+<svg class="rec" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="296" fill="#111"/><path fill="#2b2b2b" d="M442.5 42.9A294 294 0 0 1 515.0 99.5L386.3 219.5A118 118 0 0 0 357.2 196.8zM157.5 557.1A294 294 0 0 1 85.0 500.5L213.7 380.5A118 118 0 0 0 242.8 403.2z"/><g fill="none" stroke="#3f3f3f" stroke-width="1.6"><circle cx="300" cy="300" r="276"/><circle cx="300" cy="300" r="262"/><circle cx="300" cy="300" r="251"/><circle cx="300" cy="300" r="236"/><circle cx="300" cy="300" r="222"/><circle cx="300" cy="300" r="211"/><circle cx="300" cy="300" r="198"/><circle cx="300" cy="300" r="184"/><circle cx="300" cy="300" r="170"/><circle cx="300" cy="300" r="159"/><circle cx="300" cy="300" r="146"/><circle cx="300" cy="300" r="134"/></g><circle cx="300" cy="300" r="112" fill="#fff"/><path fill="#111" d="M228 256h26a44 44 0 0 1 0 88h-26zm19 16v56h7a28 28 0 0 0 0-56z"/><path fill="#111" d="M372 252a48 48 0 0 0 0 96z"/><path fill="none" stroke="#fff" stroke-width="2.4" d="M372 261a39 39 0 0 0 0 78M372 270a30 30 0 0 0 0 60"/><path fill="#fff" d="M372 286a14 14 0 0 0 0 28z"/><circle cx="300" cy="300" r="6" fill="#111"/></svg>
+</div></section>
+
+<section class="news" id="updates" aria-labelledby="signup-title"><div class="wrap two">
+<h2 id="signup-title">Hear when something new ships.</h2>
+<div>
+<form id="dc-signup">
+<label for="dc-signup-email" class="sr-only">Email address</label>
+<input type="email" id="dc-signup-email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" maxlength="254" required>
+<button class="btn" type="submit">Sign up</button>
+</form>
+<p id="dc-signup-msg" class="msg" role="status" aria-live="polite"></p>
+<p class="small">Occasional emails about new Backspin Labs tools. By subscribing you agree to receive them. See our <a href="/privacy">privacy policy</a>.</p>
+</div>
+</div></section>
+</main>
+
+<div class="ends"><div class="wrap">
+<footer class="foot">
+  <p>© 2026 Backspin Labs, LLC. Allen, Texas.</p>
+  <p><a href="https://apps.apple.com/us/app/digcrate/id6779803539" data-ga="app_store_click">Mac App Store</a> · <a href="https://github.com/backspinlabs/digcrate" data-ga="github_click">GitHub</a> · <a href="/privacy">Privacy</a></p>
+  <p class="foot-note">Guides: <a href="/harmonic-mixing-mac">Harmonic mixing on a Mac</a> · <a href="/camelot-wheel">The Camelot wheel explained</a> · <a href="/rekordbox-playlists-by-key">Rekordbox playlists in key order</a></p>
+  <p class="foot-note">DigCrate is made by <a href="https://backspinlabs.com">Backspin Labs</a>. Contact: <a href="mailto:hi@backspinlabs.com" data-ga="contact_click">hi@backspinlabs.com</a></p>
+  <p class="foot-note">Camelot Wheel is a trademark of Mixed In Key LLC. Rekordbox is a trademark of AlphaTheta Corporation; Beatport, Spotify, and SoundCloud are trademarks of their respective owners. DigCrate is not affiliated with or endorsed by any of them.</p>
+</footer>
+</div></div>
+
+<script>
+{
+  // The key record. The fit is DigCrate's own rule: same key 100, next door or relative 80,
+  // two steps 50, anything else 20 (keyCompatibility in the app).
+  const $ = (id) => document.getElementById(id);
+  const disc = $("disc"), keys = [...disc.querySelectorAll(".k")], run = ["7A", "8A"];
+  let turn = 0;
+  const read = (k) => [parseInt(k), k.slice(-1)];
+  const fit = (a, b) => {
+    const [n, l] = read(a), [m, o] = read(b), d = Math.min(Math.abs(n - m), 12 - Math.abs(n - m));
+    if (!d) return l === o ? [100, "Same key"] : [80, "Relative major/minor pair"];
+    if (l === o && d === 1) return [80, "Adjacent harmonic keys"];
+    if (l === o && d === 2) return [50, "Two-step key move"];
+    return [20, "Weak harmonic match"];
+  };
+  const show = () => {
+    const now = run[run.length - 1];
+    for (const k of keys) {
+      const [f, why] = fit(now, k.dataset.k);
+      k.setAttribute("class", "k f" + f);
+      k.setAttribute("aria-label", k.dataset.k + ", " + f + "% key fit");
+      k.setAttribute("tabindex", f > 50 ? 0 : -1);
+    }
+    disc.style.setProperty("--r", turn + "deg");
+    $("now").textContent = now;
+    $("run").replaceChildren(...run.slice(-7).map((k, i, all) => {
+      const li = document.createElement("li");
+      li.textContent = k;
+      if (i && fit(all[i - 1], k)[0] < 50) li.className = "off";
+      return li;
+    }));
+  };
+  const play = (g) => {
+    const from = run[run.length - 1], next = g.dataset.k, [f, why] = fit(from, next);
+    let step = (read(from)[0] - read(next)[0]) * 30;
+    if (step > 180) step -= 360;
+    if (step < -180) step += 360;
+    turn += step;
+    run.push(next);
+    $("pct").textContent = f;
+    $("pair").textContent = from + " into " + next;
+    $("why").textContent = why;
+    show();
+  };
+  for (const k of keys) {
+    k.setAttribute("role", "button");
+    k.addEventListener("click", () => play(k));
+    k.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); play(k); }
+    });
+  }
+  show();
+}
+</script>
 <script>
 // Shared Backspin Labs email-capture endpoint (served by the Belay waitlist worker).
 const CAPTURE_ENDPOINT = "https://belay.backspinlabs.com/api/waitlist";
