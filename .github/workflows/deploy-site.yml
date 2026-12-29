@@ -22,3 +22,11 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: e534c165d41f47d638067fb9b6d0f418
           command: deploy
+      - name: Tell Bing which pages to read again
+        continue-on-error: true
+        run: |
+          jq -n --arg key "c60d60ffdba951366e96b035c239ed78" \
+            --argjson urls "$(grep -o '<loc>[^<]*' website/sitemap.xml | sed 's/<loc>//' | jq -R . | jq -s .)" \
+            '{host: "digcrate.backspinlabs.com", key: $key, urlList: $urls}' \
+            | curl -sS --fail -X POST https://api.indexnow.org/indexnow \
+              -H 'Content-Type: application/json; charset=utf-8' --data @-
