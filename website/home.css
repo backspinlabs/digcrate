@@ -1,0 +1,149 @@
+/* The home page only. The guides and the privacy page use digcrate.css. Loads after backspin.css,
+   which holds the fonts and the light and dark colors. Made to sit beside the OrderPick and Backspin
+   home pages. Its own idea: records. A sleeve's color is its energy, from blue (mellow) to red (peak). */
+
+/* The kit's text rules, reset for this page at the same weight, so the rules below win. */
+:where(.home) :is(p,ul,ol,li,dl,dd,dt,blockquote){margin:0;padding:0;max-width:none;color:inherit;list-style:none}
+:where(.home) *{min-width:0}
+.home{--gold:#ffc917;--deep:#111;overflow-x:clip}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .home{--page:#1b1b1d;--ink:#ececec;--ink-2:#c4c4c6;--ink-3:#9c9ca0;--hair:#3a3a3d;--sheet:#262628;--deep:#000}}
+:root[data-theme=dark] .home{--page:#1b1b1d;--ink:#ececec;--ink-2:#c4c4c6;--ink-3:#9c9ca0;--hair:#3a3a3d;--sheet:#262628;--deep:#000}
+html:has(.home){scroll-padding-top:16px}
+
+:where(.home) :is(h1,h2),.num,.word{font-family:var(--font-display);font-weight:800;line-height:1;letter-spacing:-.005em;margin:0;max-width:none;text-wrap:balance}
+:where(.home) h1{font-size:clamp(40px,12.8vw,56px);line-height:.96}
+@media(min-width:700px){:where(.home) h1{font-size:clamp(56px,7vw,94px)}}
+:where(.home) h2{font-size:clamp(42px,5vw,68px);line-height:1}
+:where(.home) h3{font-size:19px;line-height:1.3;margin:0 0 4px}
+:where(.home) :focus-visible{outline-color:var(--ink)}
+.gold :focus-visible{outline-color:#111}.night :focus-visible{outline-color:#fff}
+.home .btn{font:600 17px/1.2 var(--font-text);cursor:pointer;border:2px solid var(--ink);background:var(--ink);color:var(--page);padding:14px 22px;min-height:50px;border-radius:0;text-decoration:none;display:inline-block;flex:none}
+.home .btn:hover{background:var(--gold);border-color:var(--gold);color:#111}
+.home .gold .btn{background:#111;border-color:#111;color:#fff}
+.home .gold .btn:hover{background:#fff;border-color:#fff;color:#111}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+.part{padding:clamp(64px,8.5vw,120px) 0}
+.grey{background:var(--sheet)}.gold{background:var(--gold);color:#111}.night{background:var(--deep);color:#fff}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.45;color:var(--ink-2);margin-top:18px;max-width:34em}
+.small{font-size:15px;line-height:1.45;color:var(--ink-2)}
+.gold .lead,.gold .small{color:#111}.night .lead{color:#c9c9c4}
+.lead+p{margin-top:12px;color:var(--ink-2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(36px,5vw,80px)}
+.home .two>.lead{margin-top:0}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.mid{align-items:center}}
+
+/* Every sleeve color, with text that passes on it. */
+.c1{background:#2456c7;color:#fff}.c2{background:#0b7f70;color:#fff}.c3{background:#ffc917;color:#111}.c4{background:#ff8a2a;color:#111}.c5{background:#d5291b;color:#fff}
+
+.top{border-bottom:6px solid var(--gold)}
+.top .wrap{display:flex;align-items:center;gap:26px;padding-top:12px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo img{width:40px;height:40px;border-radius:9px;background:var(--icon-plate)}.word{font-size:46px;color:var(--ink)}
+.top nav{display:flex;align-items:center;gap:26px;font-weight:600;font-size:16px}
+.top nav a:not(.btn){padding:10px 0;white-space:nowrap}
+.home .top .btn{padding:9px 15px;min-height:44px;font-size:16px}
+@media(max-width:860px){.top nav .hide{display:none}}
+@media(max-width:480px){.word{font-size:36px}.logo img{height:34px;width:34px}.logo{gap:8px}}
+
+/* Opening: the app window is the sleeve, and the record slides out of it. */
+.open{overflow:hidden;overflow:clip}
+.open .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,56px);padding-top:clamp(32px,4.6vw,72px)}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}
+.sleeve{position:relative;padding-top:23%}
+.sleeve .rec{position:absolute;width:64%;top:0;right:4%}
+.rec{display:block;overflow:visible}
+.win{position:relative;width:100%;border-radius:14px 14px 0 0;background:#2a2a2c}
+.home .sleeve{margin-bottom:-22%}
+@media(min-width:700px){.sleeve{padding:0 13% 0 0}.sleeve .rec{width:52%;top:7%;right:0}.home .sleeve{margin-bottom:-10%}}
+@media(min-width:1000px){.open .say{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:4vw;align-items:end}.open .say h1{grid-area:1/1/4/2}.open .say>:not(h1){grid-column:2}.open .say .lead{margin-top:0}.open .act{margin:20px 0 10px}}
+
+/* The set: sleeves in a crate, seen from the front. Longer and hotter means more energy. */
+blockquote{font-size:clamp(22px,2.1vw,28px);line-height:1.35;font-weight:600;margin-top:26px!important;padding-left:18px!important;border-left:8px solid var(--gold)}
+.crate li{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;margin-bottom:5px}
+.crate span{font-size:15px;color:var(--ink-2);white-space:nowrap}
+.slv{position:relative;justify-self:start;min-width:126px;display:flex;align-items:center;justify-content:space-between;height:clamp(46px,4.4vw,58px);padding:0 14px}
+.slv::before{content:"";position:absolute;z-index:-1;right:-15px;top:3px;bottom:3px;aspect-ratio:1;border-radius:50%;background:#111}
+.crate{position:relative;z-index:0;padding-right:16px!important}
+.slv b{font:800 clamp(28px,2.7vw,36px)/1 var(--font-display)}
+.slv i{font-style:normal;font-weight:600;font-size:16px;white-space:nowrap}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .slv::before{background:#000}}
+:root[data-theme=dark] .slv::before{background:#000}
+
+/* The key record */
+.spin{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.deck svg{display:block;width:100%;max-width:600px;margin:0 auto;font-family:var(--font-display);font-weight:800;-webkit-user-select:none;user-select:none}
+.deck text{text-anchor:middle;fill:#111}
+.needle{fill:#fff}
+.disc{transform:rotate(var(--r,0deg));transform-origin:300px 300px}
+.k{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.k path{fill:#1f1f21;stroke:#000;stroke-width:4}
+.home .k text{fill:#a3a3a8;transform:rotate(calc(-1*var(--r,0deg)));pointer-events:none}
+.k.f100 path{fill:#fff}.k.f80 path{fill:var(--gold)}.k.f50 path{fill:#4b4a45}
+.home .k.f100 text,.home .k.f80 text{fill:#111}.home .k.f50 text{fill:#fff}
+.k:focus{outline:0}.k:focus-visible path{stroke:#fff;stroke-width:8}
+@media(hover:hover){.k:hover path{fill:#fff}.home .k:hover text{fill:#111}}
+.fit{display:flex;align-items:center;gap:22px;margin-top:30px}
+.fit .num{font-size:clamp(84px,9vw,132px);line-height:.86;min-width:1.75em}
+.fit p{font-size:18px;line-height:1.4;color:#c9c9c4}.fit b{white-space:nowrap;font-size:22px;color:#fff;font-weight:600}
+.run{display:flex;gap:6px;margin-top:22px!important}
+.run li{background:#fff;color:#111;font:800 23px/1 var(--font-display);padding:9px 0;width:46px;text-align:center}
+.run .off{background:#d5291b;color:#fff}
+@media(min-width:940px){.spin{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center}}
+@media(prefers-reduced-motion:no-preference){.disc,.k text{transition:transform .45s cubic-bezier(.3,.8,.3,1)}.k path{transition:fill .2s}}
+
+/* The missing record */
+.miss{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,18px);align-items:center}
+.lp{aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(10px,1.3vw,18px);position:relative}
+.lp b{font:800 clamp(38px,6vw,82px)/.9 var(--font-display)}
+.lp i{font-style:normal;font-weight:600;font-size:clamp(14px,1.4vw,19px);white-space:nowrap}
+.lp em{position:absolute;left:0;top:calc(100% + 10px);font-style:normal;font-weight:600;font-size:clamp(14px,1.3vw,18px);white-space:nowrap}
+.gone{border:4px dashed var(--ink)}
+@media(max-width:859px){.miss{order:2}.home .miss{margin-bottom:26px}}
+
+/* The library */
+.lib .view{margin-top:40px;overflow:hidden;border-radius:14px;background:#2a2a2c}
+.lib img{display:block;width:100%}
+
+.home .siri h2{font-size:clamp(50px,8.2vw,120px);line-height:.96;max-width:9.5em}
+
+.rows{border-top:5px solid var(--ink)}
+.rows div{padding:18px 0;border-bottom:1px solid var(--hair);display:grid;grid-template-columns:minmax(0,1fr);gap:4px 28px}
+.rows dt{font-weight:600;font-size:19px;line-height:1.35}.rows dd{color:var(--ink-2)}
+@media(min-width:1000px){.rows div{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
+
+.big{font-size:clamp(108px,19vw,248px);line-height:.86;margin:.16em 0 .14em -.02em}
+.plans{border-top:5px solid var(--ink)}
+.plans div{padding:18px 0;border-bottom:1px solid var(--hair)}.plans p{color:var(--ink-2)}
+.home .plans .btn{margin-top:24px}
+@media(min-width:860px){.home .plans{align-self:end}}
+
+details{border-bottom:1px solid var(--hair)}details:first-of-type{border-top:5px solid var(--ink)}
+summary{cursor:pointer;font-weight:600;font-size:19px;line-height:1.35;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:18px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}.home details p{padding:0 40px 22px 0;color:var(--ink-2)}
+
+/* The end: the same record, half out of the page. */
+.end{overflow:hidden;overflow:clip}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;padding-top:clamp(64px,8vw,112px)}
+.home .end h2{font-size:clamp(54px,8.4vw,120px);line-height:.95}
+.end .rec{width:min(100%,560px);margin:0 auto -50%}
+@media(min-width:860px){.end .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;padding-bottom:clamp(64px,8vw,112px)}.end .rec{width:150%;max-width:none;margin:-12% -62% -12% 0}}
+
+.news{padding:clamp(48px,6vw,80px) 0 0}
+.home .news h2{font-size:clamp(34px,3.6vw,48px)}
+.news form{display:flex;max-width:560px}
+.news input[type=email]{flex:1 1 0;width:auto;height:58px;padding:0 16px;border-right:0}
+.home .news .btn{height:58px;white-space:nowrap}
+.home .news .small{margin-top:12px;max-width:36em}
+.home .news .msg{margin-top:12px;font-weight:600}.news .msg:empty{display:none}
+.ends{padding:32px 0 56px}.ends .foot{border-top:0}
+.home .foot p{margin-bottom:8px}
+
+/* Motion follows the scroll and never hides anything: the record turns a little on every screen, and
+   slides out of its sleeve on computers. Off for reduced motion; still where scroll timelines aren't supported. */
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:scroll()){
+.open .rec{animation:turn linear both;animation-timeline:scroll(root);animation-range:0 700px}
+@media(min-width:1000px) and (hover:hover){.open .rec{animation-name:out}}
+}}
+@keyframes turn{to{transform:rotate(40deg)}}
+@keyframes out{from{transform:translateX(-7%)}to{transform:translateX(0) rotate(40deg)}}
